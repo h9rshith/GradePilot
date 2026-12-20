@@ -1,5 +1,4 @@
 # GradePilot
-# GradePilot
 
 Plan your grades and hit the SGPA you want.
 **Exclusively for NGIT and KMEC.** 
